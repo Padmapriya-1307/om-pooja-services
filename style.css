@@ -1,0 +1,850 @@
+
+
+/* =====================================
+   OM VEDIC SERVICES - COMPLETE DESIGN
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #49311e;
+    background: #fff8e9;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 5%;
+    background: #713b1d;
+    border-bottom: 3px solid #e8c477;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: #f1d18a;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #fff2d8;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f6d58c;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#languageSelect {
+    padding: 9px;
+    border-radius: 5px;
+    border: 1px solid #d5b66f;
+    background: #fff5dc;
+    color: #713b1d;
+    font-family: inherit;
+}
+
+.nav-btn {
+    background: #e3bd70;
+    color: #713b1d;
+    padding: 11px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* HOMEPAGE */
+
+.hero {
+    min-height: 720px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 75px 7%;
+    text-align: center;
+    color: #571c0b;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 190, 80, 0.12),
+            rgba(255, 190, 80, 0.12)
+        ),
+        url("./homepage-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.small-title {
+    color: #8b4a14;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(35px, 5vw, 62px);
+    line-height: 1.3;
+    color: #642309;
+    margin-bottom: 15px;
+}
+
+.tagline {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(18px, 2.5vw, 27px);
+    font-style: italic;
+    color: #7b3814;
+    margin-bottom: 20px;
+}
+
+.decorative-line {
+    color: #a66b24;
+    font-size: 25px;
+    margin: 18px 0;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 22px;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.purohit-name {
+    font-family: 'Cinzel', serif;
+    font-size: 23px;
+    font-weight: 700;
+    color: #713b1d;
+    margin-top: 15px;
+}
+
+.hero-location {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #8b4a14;
+    margin-top: 10px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #713b1d;
+    color: #fff5df;
+}
+
+.secondary-btn {
+    border: 2px solid #713b1d;
+    color: #713b1d;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-3px);
+}
+
+.experience {
+    margin-top: 35px;
+    color: #8a541d;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+/* COMMON SECTION DESIGN */
+
+.section {
+    padding: 80px 7%;
+    text-align: center;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 244, 220, 0.28),
+            rgba(255, 244, 220, 0.28)
+        ),
+        url("./section-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+.section-tag {
+    color: #9b672d;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section h2 {
+    font-family: 'Cinzel', serif;
+    color: #713b1d;
+    font-size: clamp(25px, 3vw, 36px);
+    margin-bottom: 20px;
+}
+
+.section-intro {
+    color: #654a31;
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+/* ABOUT SECTION */
+
+.about-content {
+    max-width: 850px;
+    margin: 25px auto 0;
+    padding: 35px;
+    background: rgba(255, 250, 235, 0.91);
+    border: 1px solid #d6b477;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(105, 65, 25, 0.10);
+}
+
+.about-content h3 {
+    font-family: 'Cinzel', serif;
+    color: #713b1d;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.about-content p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+    color: #61482f;
+}
+
+.languages {
+    margin-top: 30px;
+}
+
+.languages span {
+    display: inline-block;
+    background: #f3dfb8;
+    color: #713b1d;
+    border: 1px solid #d6b477;
+    padding: 8px 17px;
+    border-radius: 20px;
+    margin: 6px;
+    font-size: 13px;
+}
+
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.service-card,
+.material-card {
+    background: rgba(255, 250, 235, 0.91);
+    border: 1px solid #d8b477;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(105, 65, 25, 0.12);
+    transition: 0.3s ease;
+}
+
+.service-card:hover,
+.material-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(105, 65, 25, 0.20);
+    border-color: #a87532;
+}
+
+.service-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.service-card h3,
+.material-card h3 {
+    color: #713b1d;
+    margin-bottom: 16px;
+    font-family: 'Cinzel', serif;
+}
+
+.service-card ul {
+    list-style: none;
+    text-align: left;
+    display: inline-block;
+}
+
+.service-card li {
+    color: #61482f;
+    line-height: 2;
+}
+
+.service-card li::before {
+    content: "✦ ";
+    color: #b17a32;
+}
+
+/* POOJA MATERIALS */
+
+.material-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 950px;
+    margin: 35px auto 0;
+}
+
+.material-card p {
+    color: #61482f;
+    line-height: 1.9;
+}
+
+/* CONTACT SECTION */
+
+.contact-details {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background: rgba(255, 250, 235, 0.92);
+    border: 1px solid #d6b477;
+    border-radius: 12px;
+    line-height: 2.2;
+}
+
+.contact-details a {
+    color: #9b5b20;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* BOOKING FORM */
+
+#bookingForm {
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: rgba(255, 250, 235, 0.95);
+    border: 1px solid #d6b477;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(105, 65, 25, 0.12);
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    border: 1px solid #d5b77e;
+    border-radius: 6px;
+    background: #fffdf8;
+    color: #49311e;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+#bookingForm textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus,
+#bookingForm textarea:focus {
+    outline: 2px solid #bd8b42;
+    border-color: transparent;
+}
+
+#bookingForm button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    background: #713b1d;
+    color: #fff5df;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#bookingForm button:hover {
+    background: #92562b;
+}
+
+/* FOOTER */
+
+footer {
+    background: #713b1d;
+    color: #fff1d4;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 3px solid #e8c477;
+}
+
+footer h2 {
+    font-family: 'Cinzel', serif;
+    color: #f1d18a;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.copyright {
+    margin-top: 18px;
+    color: #e4c99b;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .nav-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px 12px;
+        gap: 14px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    nav {
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .nav-actions {
+        width: 100%;
+    }
+
+    .hero {
+        min-height: 650px;
+        padding: 60px 20px;
+        background-position: center;
+    }
+
+    .small-title {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .purohit-name {
+        font-size: 20px;
+    }
+
+    .hero-location {
+        font-size: 10px;
+    }
+
+    .section {
+        padding: 60px 18px;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .about-content,
+    .service-card,
+    .material-card,
+    #bookingForm {
+        padding: 23px 18px;
+    }
+
+    .service-grid,
+    .material-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-details {
+        padding: 20px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Floating WhatsApp Button */
+.floating-whatsapp {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    transition: 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+    background: #1da851;
+    transform: translateY(-3px);
+}
+
+.whatsapp-icon {
+    font-size: 22px;
+}
+
+@media (max-width: 600px) {
+    .floating-whatsapp {
+        right: 14px;
+        bottom: 14px;
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+}
+
+/* Floating Contact Buttons */
+
+.floating-contact-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.floating-call,
+.floating-contact-buttons .floating-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 20px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s ease;
+}
+
+.floating-call {
+    background: #A66A32;
+}
+
+.floating-contact-buttons .floating-whatsapp {
+    background: #25D366;
+}
+
+.floating-call:hover,
+.floating-contact-buttons .floating-whatsapp:hover {
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .floating-contact-buttons {
+        right: 12px;
+        bottom: 14px;
+        gap: 9px;
+    }
+
+    .floating-call,
+    .floating-contact-buttons .floating-whatsapp {
+        padding: 11px 16px;
+        font-size: 12px;
+    }
+}
+
+/* FIXED FLOATING CONTACT BUTTONS */
+
+.floating-contact-buttons {
+    position: fixed !important;
+    right: 18px !important;
+    bottom: 20px !important;
+    z-index: 99999 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    gap: 12px !important;
+}
+
+.floating-contact-buttons a {
+    position: static !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    width: auto !important;
+    min-width: 135px;
+    padding: 13px 18px;
+
+    border-radius: 40px;
+    color: white !important;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 600;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.floating-contact-buttons .floating-call {
+    background: #A66A32 !important;
+}
+
+.floating-contact-buttons .floating-whatsapp {
+    background: #25D366 !important;
+}
+
+@media (max-width: 600px) {
+    .floating-contact-buttons {
+        right: 12px !important;
+        bottom: 14px !important;
+        gap: 10px !important;
+    }
+
+    .floating-contact-buttons a {
+        min-width: 125px;
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+}
+
+/* WHY CHOOSE US SECTION */
+
+.why-us {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.why-card {
+    background: rgba(255, 248, 232, 0.88);
+    border: 1px solid #d8b77b;
+    border-radius: 16px;
+    padding: 30px 18px;
+    box-shadow: 0 5px 18px rgba(75, 45, 15, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-7px);
+}
+
+.why-card span {
+    font-size: 35px;
+}
+
+.why-card h3 {
+    color: #805027;
+    margin: 15px 0 10px;
+    font-size: 18px;
+}
+
+.why-card p {
+    color: #59432f;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .why-card {
+        padding: 22px 12px;
+    }
+}
+
+@media (max-width: 420px) {
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* POOJA GALLERY */
+
+.gallery {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.gallery-image {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    border: 3px solid #c69b55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(70, 40, 10, 0.18);
+}
+
+.gallery-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        padding: 45px 5%;
+    }
+
+    .gallery-image {
+        border-radius: 12px;
+    }
+}
+
+/* Elegant font for all pooja names */
+
+.service-card h3 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: #805027;
+    letter-spacing: 0.5px;
+}
+
+/* CUSTOMER TESTIMONIALS */
+
+.testimonials {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.testimonial-card {
+    background: rgba(255, 248, 232, 0.94);
+    border: 1px solid #d8b77b;
+    border-radius: 18px;
+    padding: 30px 22px;
+    box-shadow: 0 6px 20px rgba(75, 45, 15, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-6px);
+}
+
+.testimonial-card .stars {
+    color: #c28a25;
+    font-size: 23px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.testimonial-card p {
+    color: #59432f;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.testimonial-card h3 {
+    color: #805027;
+    margin-top: 22px;
+    font-size: 17px;
+}
+
+.testimonial-card span {
+    color: #94734d;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
